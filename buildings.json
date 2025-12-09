@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Office Block A",
+    "energyEfficiencyScore": 80,
+    "co2Emissions": 45.0,
+    "safetyCertificates": ["FireSafety", "StructuralSafety"]
+  },
+  {
+    "name": "Warehouse B",
+    "energyEfficiencyScore": 65,
+    "co2Emissions": 60.0,
+    "safetyCertificates": ["StructuralSafety"]
+  }
+]

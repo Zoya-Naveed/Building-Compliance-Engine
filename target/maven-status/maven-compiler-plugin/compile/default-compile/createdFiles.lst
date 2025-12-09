@@ -1,0 +1,9 @@
+com\bre\compliance\Main$1.class
+com\bre\compliance\model\Building.class
+com\bre\compliance\service\ComplianceEvaluator.class
+com\bre\compliance\rules\EnergyEfficiencyRule.class
+com\bre\compliance\rules\SafetyCertificationRule.class
+com\bre\compliance\rules\ComplianceRule.class
+com\bre\compliance\Main.class
+com\bre\compliance\rules\CarbonEmissionRule.class
+com\bre\compliance\model\ComplianceResult.class

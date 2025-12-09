@@ -1,0 +1,8 @@
+C:\Users\zoyan\Documents\building-compliance-engine\src\main\java\com\bre\compliance\Main.java
+C:\Users\zoyan\Documents\building-compliance-engine\src\main\java\com\bre\compliance\model\Building.java
+C:\Users\zoyan\Documents\building-compliance-engine\src\main\java\com\bre\compliance\model\ComplianceResult.java
+C:\Users\zoyan\Documents\building-compliance-engine\src\main\java\com\bre\compliance\rules\CarbonEmissionRule.java
+C:\Users\zoyan\Documents\building-compliance-engine\src\main\java\com\bre\compliance\rules\ComplianceRule.java
+C:\Users\zoyan\Documents\building-compliance-engine\src\main\java\com\bre\compliance\rules\EnergyEfficiencyRule.java
+C:\Users\zoyan\Documents\building-compliance-engine\src\main\java\com\bre\compliance\rules\SafetyCertificationRule.java
+C:\Users\zoyan\Documents\building-compliance-engine\src\main\java\com\bre\compliance\service\ComplianceEvaluator.java
